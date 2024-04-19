@@ -12,8 +12,10 @@
 5. Next, go to 'Workspaces' then click 'Add a Github workspace' which prompts up this user interface,
 ![image](https://github.com/thementarianonline/thementarian-hugo/assets/149744220/b8c14c91-df8b-4e94-a4bc-b6d62724cdfb)
 
-Repository URL: https://github.com/thementarianonline/thementarian-hugo
-Folder path: /content/posts
-branch: main
+`Repository URL: https://github.com/thementarianonline/thementarian-hugo`
+
+`Folder path: /content/posts`
+
+`branch: main`
 
 6. Once you are done, congratulations, you are now in the 'posts' workspace!
