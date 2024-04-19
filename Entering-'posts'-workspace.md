@@ -7,19 +7,6 @@
 ![image](https://github.com/thementarianonline/thementarian-hugo/assets/149744220/ef62d11d-b003-4cd6-b91e-08df887359c5)
 
 4. Under 'Custom Settings', paste the following:
-
-newFileContent: |
-  +++
-  title = ""
-  date = YYYY-MM-DD
-  author = "name"
-  categories = ""
-  url = ""
-  description = "" 
-  draft = true
-  +++
-
-Make sure to indent everything like this image below,
 ![image](https://github.com/thementarianonline/thementarian-hugo/assets/149744220/6683fccc-99a5-4a03-8375-3d84f266c3e6)
 
 5. Next, go to 'Workspaces' then click 'Add a Github workspace' which prompts up this user interface,
