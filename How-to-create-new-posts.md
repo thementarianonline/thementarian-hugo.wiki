@@ -10,3 +10,10 @@
 5. Fill in `repository URL: https://github.com/thementarianonline/thementarian-hugo` then click OK.
 
 And you have published them to GitHub!
+
+**About adding images
+
+Adding images isn't difficult but it can be a bit of a hassle. 
+
+When creating a new post with images, make sure it is within a folder. 
+Within URL, write down the image file. 
